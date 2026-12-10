@@ -7,7 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="https://s3m.stream"><img src="https://img.shields.io/badge/docs-s3m.stream-0B6FD1" alt="Documentation"></a>
   <a href="https://github.com/s3m/s3m/actions/workflows/build.yml"><img src="https://github.com/s3m/s3m/actions/workflows/build.yml/badge.svg" alt="Test &amp; Build"></a>
   <a href="https://codecov.io/gh/s3m/s3m"><img src="https://codecov.io/gh/s3m/s3m/graph/badge.svg?token=Y2BQJUGPJ5" alt="codecov"></a>
   <a href="https://crates.io/crates/s3m"><img src="https://img.shields.io/crates/v/s3m.svg" alt="s3m on crates.io"></a>
