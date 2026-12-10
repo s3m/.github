@@ -1,15 +1,18 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/logo.png">
-  <img align="left" alt="s3m logo" src="./assets/logo.png" width="100" hspace="10">
-</picture>
-
-<h3>s3m</h3>
-
-**Stream files and live data to S3-compatible storage.**<br>
-<sub>resumable multipart • STDIN pipes • Zstd &amp; AEAD • Object Lock • Rust</sub>
-
-<br clear="left">
+<table role="presentation">
+  <tr>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/logo.png">
+        <img alt="" src="./assets/logo.png" width="115">
+      </picture>
+    </td>
+    <td>
+      <strong>s3m — Stream to S3-compatible storage</strong><br>
+      <sub>Resumable multipart • STDIN pipes • Zstd &amp; AEAD • Object Lock • Rust</sub>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/s3m/s3m/actions/workflows/build.yml"><img src="https://github.com/s3m/s3m/actions/workflows/build.yml/badge.svg" alt="Test &amp; Build"></a>
