@@ -1,10 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="./assets/logo.png">
-  <img align="left" alt="s3m logo" src="./assets/logo.png" width="161">
+  <img align="left" alt="s3m logo" src="./assets/logo.png" width="100" hspace="10">
 </picture>
 
-<h1>s3m</h1>
+<h3>s3m</h3>
 
 **Stream files and live data to S3-compatible storage.**<br>
 <sub>resumable multipart • STDIN pipes • Zstd &amp; AEAD • Object Lock • Rust</sub>
