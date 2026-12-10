@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="190" viewBox="0 0 760 190" role="img">
+  <title>s3m — Stream to S3-compatible storage</title>
+  <defs>
+    <linearGradient id="surface" x2="100%" y2="100%">
+      <stop stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e7f1ff"/>
+    </linearGradient>
+    <linearGradient id="stream" gradientUnits="userSpaceOnUse" x1="24" x2="158">
+      <stop stop-color="#1acde8"/>
+      <stop offset="1" stop-color="#0081ff"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="758" height="188" rx="16" fill="url(#surface)" stroke="#cbd5e1" stroke-width="1.5"/>
+  <path d="M675 35h0m22 0h0m22 0h0m-44 22h0m22 0h0m22 0h0m-44 22h0m22 0h0m22 0h0"
+        fill="none" stroke="#97b4d5" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+
+  <g transform="translate(32 34) scale(.48)">
+    <path d="M124 80C133 51 162 32 193 32c33 0 61 23 69 55 23-3 44 13 47 36 18 6 29 22 29 41 0 26-21 47-47 47h-42m-139 0h70"
+          fill="none" stroke="#0f172a" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M213 128l-34 38h23v62h23v-62h23z" fill="#0f172a" stroke="#0f172a" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M65 107h0m25 0h61M31 132h19m26 0h50M50 158h58m25 0h0M31 183h0m27 0h0m26 0h49"
+          fill="none" stroke="url(#stream)" stroke-width="14" stroke-linecap="round"/>
+  </g>
+
+  <text x="227" y="81" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="54" font-weight="700" letter-spacing="-2">s3m</text>
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="230" y="119" fill="#243750" font-size="26" font-weight="600">Stream to S3-compatible storage</text>
+    <text x="230" y="150" fill="#465971" font-size="17">Resumable uploads · STDIN · Zstd &amp; AEAD · Object Lock</text>
+  </g>
+</svg>
