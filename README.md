@@ -1,7 +1,7 @@
-# s3m `.github`
+# s3m/.github
 
-Organization-level GitHub configuration and profile for [github.com/s3m](https://github.com/s3m).
+This repository holds organization-wide GitHub metadata for **s3m**.
 
-- [profile/README.md](profile/README.md) — Organization profile displayed at [https://github.com/s3m](https://github.com/s3m)
-- [s3m/s3m](https://github.com/s3m/s3m) — Main repository (`s3m` CLI and `s3m-core` library)
-- [s3m/docs](https://github.com/s3m/docs) — Documentation site ([s3m.stream](https://s3m.stream))
+- Organization profile page: [`profile/README.md`](profile/README.md) (rendered at [github.com/s3m](https://github.com/s3m))
+- Main project repository: [`s3m/s3m`](https://github.com/s3m/s3m)
+- Documentation repository: [`s3m/docs`](https://github.com/s3m/docs) ([s3m.stream](https://s3m.stream))
