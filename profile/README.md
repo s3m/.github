@@ -1,10 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="s3m — Stream to S3-compatible storage" src="./assets/banner-light.svg" width="760">
-  </picture>
-</p>
+**s3m** is a fast, low-footprint **CLI and Rust library** for reliably storing files and live data streams in **S3-compatible object storage** (AWS S3, Cloudflare R2, Backblaze B2, MinIO, RustFS, and more).
 
 <p align="center">
   <a href="https://github.com/s3m/s3m/actions/workflows/build.yml"><img src="https://github.com/s3m/s3m/actions/workflows/build.yml/badge.svg" alt="Test &amp; Build"></a>
@@ -16,8 +10,6 @@
 </p>
 
 ---
-
-**s3m** is a fast, low-footprint **CLI and Rust library** for reliably storing files and live data streams in **S3-compatible object storage** (AWS S3, Cloudflare R2, Backblaze B2, MinIO, RustFS, and more).
 
 Built for resource-constrained environments and critical workloads like database backups, `s3m` resumes interrupted multipart file uploads, streams directly from `STDIN` without staging full archives on disk, and supports on-the-fly Zstandard compression, ChaCha20-Poly1305 encryption, and S3 Object Lock (WORM).
 
